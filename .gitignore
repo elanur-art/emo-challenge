@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# PyCharm
+.idea/
+
+# Virtual env
+venv/
+.env/
+
+# Dataset
+*.wav
+*.mp3
+*.flac
+*.xlsx
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
